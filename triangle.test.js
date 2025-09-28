@@ -6,8 +6,8 @@ test("TC1 : 100,100,100", () => {
 });
 
 // Isosceles
-test("TC2 : 100,100,50", () => {
-  expect(TriangleCalculator(100, 100, 50)).toBe("Isosceles");
+test("TC2 : 100,50,100", () => {
+  expect(TriangleCalculator(100, 50, 100)).toBe("Isosceles");
 });
 
 // Scalene
